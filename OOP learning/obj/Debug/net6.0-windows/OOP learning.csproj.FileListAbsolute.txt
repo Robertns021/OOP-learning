@@ -1,0 +1,17 @@
+C:\Users\molna\Documents\GitHub\OOP learning\OOP learning\bin\Debug\net6.0-windows\OOP learning.exe
+C:\Users\molna\Documents\GitHub\OOP learning\OOP learning\bin\Debug\net6.0-windows\OOP learning.deps.json
+C:\Users\molna\Documents\GitHub\OOP learning\OOP learning\bin\Debug\net6.0-windows\OOP learning.runtimeconfig.json
+C:\Users\molna\Documents\GitHub\OOP learning\OOP learning\bin\Debug\net6.0-windows\OOP learning.dll
+C:\Users\molna\Documents\GitHub\OOP learning\OOP learning\bin\Debug\net6.0-windows\OOP learning.pdb
+C:\Users\molna\Documents\GitHub\OOP learning\OOP learning\obj\Debug\net6.0-windows\OOP learning.csproj.AssemblyReference.cache
+C:\Users\molna\Documents\GitHub\OOP learning\OOP learning\obj\Debug\net6.0-windows\OOP_learning.Form1.resources
+C:\Users\molna\Documents\GitHub\OOP learning\OOP learning\obj\Debug\net6.0-windows\OOP learning.csproj.GenerateResource.cache
+C:\Users\molna\Documents\GitHub\OOP learning\OOP learning\obj\Debug\net6.0-windows\OOP learning.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\molna\Documents\GitHub\OOP learning\OOP learning\obj\Debug\net6.0-windows\OOP learning.AssemblyInfoInputs.cache
+C:\Users\molna\Documents\GitHub\OOP learning\OOP learning\obj\Debug\net6.0-windows\OOP learning.AssemblyInfo.cs
+C:\Users\molna\Documents\GitHub\OOP learning\OOP learning\obj\Debug\net6.0-windows\OOP learning.csproj.CoreCompileInputs.cache
+C:\Users\molna\Documents\GitHub\OOP learning\OOP learning\obj\Debug\net6.0-windows\OOP learning.dll
+C:\Users\molna\Documents\GitHub\OOP learning\OOP learning\obj\Debug\net6.0-windows\refint\OOP learning.dll
+C:\Users\molna\Documents\GitHub\OOP learning\OOP learning\obj\Debug\net6.0-windows\OOP learning.pdb
+C:\Users\molna\Documents\GitHub\OOP learning\OOP learning\obj\Debug\net6.0-windows\OOP learning.genruntimeconfig.cache
+C:\Users\molna\Documents\GitHub\OOP learning\OOP learning\obj\Debug\net6.0-windows\ref\OOP learning.dll
